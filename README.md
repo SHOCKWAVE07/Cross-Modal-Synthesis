@@ -43,7 +43,7 @@ enhanced-cs-vqvae/
 
 ### Setup
 ```bash
-git clone https://github.com/otakuresearcher/CrossModal-MRI-Synthesis.git
+git clone <link>
 cd CrossModal-MRI-Synthesis
 ```
 
